@@ -10,7 +10,7 @@ The core analysis package provides a number of shared modules for displaying dat
 
 ## About
 
-The about module is always positioned at the top of the page, and provides a breif introduction to the job, and the analysis of the job. It displays the content defined in the job's meta file.
+The about module is always positioned at the top of the page, and provides a brief introduction to the job, and the analysis of the job. It displays the content defined in the job's meta file.
 
 This content will be the same for every user, and shouldn't contain any "analysis" per se. It is, however, an excellent spot to provide links to guides and other documents that may be useful to the user.
 
@@ -41,8 +41,8 @@ Suggestions also contain a "severity", which is used both to prioritise which su
 
 - **Morbid:** Included here _purely_ for completion's sake. Don't use it. This suggestion severity is reserved for the "Don't die" suggestion, and is reserved such that that suggestion is always at the top of the list.
 - **Major:** Displayed at the top of the list (unless the user died). Major suggestions should be reserved for significant rotational problems that would actively _and_ drastically impact the user's ability to perform well.
-- **Medium:** Displayed under Major suggestions, and are the lowest level displayed by default. Medium should be used for rotational mistakes that would definately have impacted performance, but are less drastic - and hence shouldn't be prioritised over major issues.
-- **Minor:** The lowest severity, only displayed if toggled on in the suggestion view. Minor suggestions are best used for nitpicks and rotational mistakes that might've been a fatfinger. The sort of stuff that's worth flagging, but not important to fix when there might be more serious stuff to address.
+- **Medium:** Displayed under Major suggestions, and are the lowest level displayed by default. Medium should be used for rotational mistakes that would definitely have impacted performance, but are less drastic - and hence shouldn't be prioritised over major issues.
+- **Minor:** The lowest severity, only displayed if toggled on in the suggestion view. Minor suggestions are best used for nitpicks and rotational mistakes that might've been a fat-finger. The sort of stuff that's worth flagging, but not important to fix when there might be more serious stuff to address.
 
 ## Statistics
 
@@ -64,6 +64,6 @@ Also consider using the tools available to link down _to_ the timeline from othe
 
 ## Changelog
 
-Akin the the About module, the Changelog shouldn't contain any analysis results. It's situated permanantly beneath all other content on the page, and should display a list of changes that have been made to both core, and the job being analysed.
+Akin the the About module, the Changelog shouldn't contain any analysis results. It's situated permanently beneath all other content on the page, and should display a list of changes that have been made to both core, and the job being analysed.
 
 If you're making changes to anything in the parser, make sure you include a changelog entry outlining the changes you've made!
